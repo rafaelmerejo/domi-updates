@@ -1,5 +1,5 @@
 # Domi update (firmado, no editar a mano)
-version=12
-file=DomiCliente-12.jar
-sha256=23aef3a6175a0d08aa37679ff4895c1a6dfc040c2d14e8e7053eb5a081573061
-sig=MEUCIB71JQT6I/U6m+tYo/TAbTxSdhKjvke31Wc4JyOV9WdlAiEA2/2xe8iSD6JzSeSklax72TRaAGkoJ7UiJgZ2km9shHM=
+version=14
+file=DomiCliente-14.jar
+sha256=403772fa7e6886de0d50e11fbe90dbf0f6857f65132afc3dc77d3a2f178c5804
+sig=MEUCIA6skJKsZajpydHMnNuNIJAPzDG8k7FLVlqK3X69fF3JAiEAlurNoYrJnMeqK4NEEQ2jDAjRlUEn2vLNSKwjJSBGO/Q=
