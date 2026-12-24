@@ -1,5 +1,5 @@
 # Domi update (firmado, no editar a mano)
-version=33
-file=DomiCliente-33.jar
-sha256=8078ede3251543d8d87ddce136b99f0d908cfa1e502ba9ca110c4454f8390089
-sig=MEYCIQCUAwZSvl+YHB5mLUjHmWPEZrrtVVZKZdspsBhmFXZg+QIhAKyk7FLZ3ZVdLsMI03fKbqZ8zUGJx+SuzBzsEyNAb8Bx
+version=34
+file=DomiCliente-34.jar
+sha256=2739d7c5ec1c45581cc2c6f3329a3637d77f6495a64884f07af7aa269f850c59
+sig=MEQCIGHQ54N5I63QJu8kvaMws4dZ64zULhdNe5BdK34zkbDnAiBUn857eRxTR6pb+PWj4WPiJrTgGd4S2qCtyhlKPejGnw==
